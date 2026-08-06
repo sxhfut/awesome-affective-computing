@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <!-- emotion wheel -->
+  <g transform="translate(220,160)">
+    <circle r="110" fill="none" stroke="url(#ring)" stroke-width="10" opacity="0.9"/>
+    <circle r="70" fill="none" stroke="#475569" stroke-width="2" opacity="0.6"/>
+    <circle r="30" fill="none" stroke="#64748b" stroke-width="2" opacity="0.5"/>
+    <g stroke="#334155" stroke-width="1.5" opacity="0.5">
+      <line x1="0" y1="-110" x2="0" y2="110"/>
+      <line x1="-110" y1="0" x2="110" y2="0"/>
+      <line x1="-78" y1="-78" x2="78" y2="78"/>
+      <line x1="-78" y1="78" x2="78" y2="-78"/>
+    </g>
+    <circle cx="0" cy="0" r="6" fill="#f472b6"/>
+    <!-- drifting nodes (tacit field / inertia streaks) -->
+    <circle cx="140" cy="-30" r="5" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="-150" cy="40" r="4" fill="#a78bfa" opacity="0.7"/>
+    <circle cx="120" cy="120" r="3" fill="#f472b6" opacity="0.6"/>
+  </g>
+  <text x="430" y="120" fill="#f1f5f9" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700">Awesome</text>
+  <text x="430" y="178" fill="url(#ring)" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700">Affective Computing</text>
+  <text x="432" y="222" fill="#94a3b8" font-family="Helvetica, Arial, sans-serif" font-size="22">Ubiquitous Psychological Computing · 情感计算资源全集</text>
+  <text x="432" y="262" fill="#64748b" font-family="Helvetica, Arial, sans-serif" font-size="16">papers · datasets · tools · agents · labs — curated by MAC-Lab</text>
+</svg>
