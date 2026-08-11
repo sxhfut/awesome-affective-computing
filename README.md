@@ -73,6 +73,7 @@ Core building blocks:
 - **Mai, S. et al. (2020).** *Analyzing the Affective Brain* — transformer-based multimodal fusion.
 - **Liu, Z. et al. (2022).** *SSAM / target-aware attention* for multimodal emotion recognition.
 - **Toisoul, A. et al. (2021).** *Estimation of continuous valence and arousal from faces.* Nature Machine Intelligence. — [`emonet`](https://github.com/sxhfut/emonet) (paper implementation).
+- **Zheng, K. et al. (2026).** *Do We Really Need Multimodal Emotion Language Models Larger Than 1B Parameters?* ACM MM 2026 / [arXiv](https://arxiv.org/abs/2607.12787) / [code](https://github.com/GAIR-Lab/Light-MER). — Light-MER shows sub-1B multimodal emotion language models can retain strong MER reasoning with SWD-H distillation and M-GRPO refinement.
 
 ---
 
