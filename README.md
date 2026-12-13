@@ -7,7 +7,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Last Update](https://img.shields.io/badge/updated-2026--08-brightgreen)](https://github.com/sxhfut/awesome-affective-computing)
+[![Last Update](https://img.shields.io/badge/updated-2026--12-brightgreen)](https://github.com/sxhfut/awesome-affective-computing)
 [![Star History](https://img.shields.io/badge/star%20history-click-blue)](https://star-history.com/#sxhfut/awesome-affective-computing&Date)
 
 <br>
@@ -22,7 +22,8 @@
 
 - [What is Affective Computing / UPC?](#what-is-affective-computing--upc)
 - [📚 Foundational Theory](#-foundational-theory)
-- [🧠 Multimodal Emotion Recognition](#-multimodal-emotion-recognition)
+- [🧠 Multimodal Emotion Recognition & Distributional FER](#-multimodal-emotion-recognition--distributional-fer)
+- [🧩 MLLMs, Reasoning Models & Affective Mind Simulation](#-mllms-reasoning-models--affective-mind-simulation)
 - [💬 Affective NLP & Emotion-Aware Dialogue](#-affective-nlp--emotion-aware-dialogue)
 - [🧬 Psychological Computing & Mental Health](#-psychological-computing--mental-health)
 - [🤖 Emotion-Aware Agents & Memory](#-emotion-aware-agents--memory)
@@ -64,15 +65,30 @@ Core building blocks:
 
 ---
 
-## 🧠 Multimodal Emotion Recognition
+## 🧠 Multimodal Emotion Recognition & Distributional FER
 
 - **Poria, S. et al. (2017).** *Context-Dependent Sentiment Analysis in User-Generated Videos.* — **CMU-MOSI** dataset & baseline.
 - **Zadeh, A. et al. (2018).** *Multimodal Language Analysis in the Wild (CMU-MOSEI).* ACL.
-- **Kollias, D. et al.** *Aff-Wild / ABAW* series (FG, CVPR Workshops) — in-the-wild facial affect + action units.
+- **Li, S., Deng, W. & Du, J. (2017/2019).** *Reliable Crowdsourcing and Deep Locality-Preserving Learning for Expression Recognition in the Wild* — **RAF-DB**, **RAF-ML** (multi-label compound/distributional FER), and **RAF-AU** benchmarks.
+- **Barsoum, E. et al. (2016).** *Training Deep Networks for Facial Expression Recognition with Crowd-Sourced Label Distribution* (ICMI) — **FERPlus** 10-annotator vote distribution gold standard.
+- **Kollias, D. et al.** *Aff-Wild / Aff-Wild2 / ABAW* series (FG, CVPR Workshops) — in-the-wild facial affect, valence/arousal, and action units.
 - **Mollahosseini, A. et al. (2017).** *AffectNet* — large-scale facial expression + valence/arousal database.
+- **Liu, H. et al. (2022).** *Make Acoustic and Visual Cues Matter: CH-SIMS v2.0 Dataset and AV-Mixup Consistent Module* (ICMI) — Chinese multimodal sentiment with independent unimodal labels.
 - **Mai, S. et al. (2020).** *Analyzing the Affective Brain* — transformer-based multimodal fusion.
 - **Liu, Z. et al. (2022).** *SSAM / target-aware attention* for multimodal emotion recognition.
 - **Toisoul, A. et al. (2021).** *Estimation of continuous valence and arousal from faces.* Nature Machine Intelligence. — [`emonet`](https://github.com/sxhfut/emonet) (paper implementation).
+- **Fairness & Ambiguity-Aware FER** — moving beyond hard one-hot classification toward label-distribution learning, annotator disagreement modeling (Dawid–Skene / rater-projection models), demographic bias auditing, and calibrated abstention under occlusion/conflict.
+
+---
+
+## 🧩 MLLMs, Reasoning Models & Affective Mind Simulation
+
+- **Sabour, S. et al. (2024).** *EmoBench: Evaluating the Emotional Intelligence of Large Language Models* (ACL 2024) — emotional understanding and application benchmark for LLMs.
+- **Chen, Z. et al. (2024).** *ToMBench: Benchmarking Theory of Mind in Large Language Models* (ACL 2024) — bilingual Theory-of-Mind evaluation across beliefs, desires, intentions, and emotions.
+- **Xu, H. et al. (2024).** *OpenToM: A Comprehensive Benchmark for Evaluating Theory-of-Mind Reasoning Capabilities of Large Language Models* (ACL 2024) — narrative ToM with explicit character personas and physical/psychological states.
+- **Lian, Z. et al. (2024/2025).** *MERBench / Emotion-LLaMA* — unified multimodal emotion recognition and reasoning with audiovisual LLMs.
+- **Structured Affective Mind Simulation & Epistemic Boundaries** — emerging shift from flat chain-of-thought prompting toward explicit state registers (participant knowledge masks, surface-vs-inner affect, residual state updates, and anti-hallucination abstention on ambiguous multimodal cues).
+- **Embodied Affective Interfaces & Edge Deployment** — real-time low-latency expression engines on microcontrollers (e.g., ESP32-S3) and local Apple Silicon / edge GPU model selection for privacy-preserving affective interaction.
 
 ---
 
@@ -134,13 +150,18 @@ Core building blocks:
 ## 📊 Datasets & Benchmarks
 
 - **CMU-MOSI / CMU-MOSEI** — multimodal sentiment & emotion (text+audio+vision).
-- **IEMOCAP** — acted multimodal emotion (6 emotions).
-- **MELD** — multi-party emotion in dialogue.
-- **MSED** — multimodal speech emotion.
-- **AffectNet / EmoDB / RAVDESS / SAVEE** — facial / vocal expression.
+- **CH-SIMS / CH-SIMS v2.0** — Chinese multimodal sentiment with independent text/audio/visual labels.
+- **IEMOCAP** — acted multimodal emotion with multi-annotator ratings.
+- **MELD** — multi-party emotion lines in dialogue (*Friends* sitcom).
+- **CPED** — Chinese personalized and emotional dialogue dataset.
+- **RAF-DB / RAF-ML / RAF-Compound / RAF-AU** — in-the-wild basic, multi-label, compound facial expressions, and action units.
+- **FERPlus** — 10-annotator crowd-voted facial expression label distributions.
+- **AffectNet / EmoDB / RAVDESS / SAVEE / CREMA-D** — facial & audiovisual vocal expression.
 - **Aff-Wild2 / ABAW** — large-scale in-the-wild facial affect + AU.
-- **GoEmotions** — fine-grained text emotion.
-- **SEWA** — real-world multimodal affect.
+- **GoEmotions** — 58k Reddit comments with 82 individual annotator IDs and 27 fine-grained emotion categories.
+- **DailyDialog / EmpatheticDialogues / ESConv** — emotional and supportive dialogue corpora.
+- **EmoBench / ToMBench / OpenToM** — LLM emotional intelligence and Theory-of-Mind reasoning benchmarks.
+- **SEWA** — real-world cross-cultural multimodal affect.
 
 ---
 
@@ -159,6 +180,8 @@ Core building blocks:
 
 | Project | What it is |
 |---|---|
+| [MindChan](https://github.com/sxhfut/MindChan) | Continuous expression engine for a 2-inch desktop robot — 71 expressions, 3 colours, 16 ms/frame on ESP32-S3. *"The body is open; the mind is not."* |
+| [MindModel](https://github.com/sxhfut/MindModel) | Local LLM & hardware selector (macOS SwiftUI + Rust core, open-source & offline) — tells you what local models your machine can run, how fast, and why. |
 | [Emotion-Memory](https://github.com/sxhfut/Emotion-Memory) | LLM-driven emotion-targeted memory engine with **emotional inertia, tacit field, dyadic relational memory, offline replay** — runs with *no API key*. ⭐ Live demo included. |
 | [memos-mind](https://github.com/sxhfut/memos-mind) | Three-layer mind-memory system (affective + personality + values + user-perception). Published on PyPI. |
 | [nuwa-skill](https://github.com/sxhfut/nuwa-skill) | Claude-Code skill that distills *how anyone thinks* into a reusable agent persona. |
